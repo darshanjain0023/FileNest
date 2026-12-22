@@ -99,7 +99,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-**Darshan**
+**Darshan Jain**
 
 B.Tech Computer Science and Engineering (AI & ML)
 RV University
